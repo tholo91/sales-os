@@ -20,6 +20,7 @@ Choose the smallest surface where the person already expects this kind of exchan
 | The person has visible professional context but no warm path | LinkedIn | Reference one real trigger and ask permission for one concrete example. |
 | You have an expected, permissioned professional route | Email | State why them, one reason for contact, and one small CTA. |
 | The person invited a synchronous conversation | Phone or call | Confirm relevance with one question; do not force a demo. |
+| Nobody invited a call, but a concrete fact from before the call shows they would expect one on this topic | Cold call | Pass the pre-call legal check in `knowledge/strategies/cold-call.md`, then state name, reason, and one question. |
 
 Before choosing, verify four things: the person's actual behaviour, relationship temperature, market and platform risk, and whether the first move would still be useful without a product mention. If those point to different channels, prefer the lower-pressure route.
 

@@ -88,7 +88,7 @@ One pass, in this order; never shown to the founder as a score.
 4. One detail only this founder can know: a dated observation, decision, screenshot, consented user message, or number with its definition. LinkedIn defines slop by a missing point of view or substance, not by style (2026-09-15).
 5. One plain sentence says what the reader can do with the product, in outcome words with concrete nouns (who, what), no input steps; a stranger cannot care how something spreads or counts if they cannot picture it. Scope caveats stay one plain sentence, so the point of the post (for a why-post: the why, in one line he would say aloud) stays the centre.
 6. A real problem may be named plainly; never add negative or emotive words for effect.
-7. Working rule: the promise is complete in about the first two lines. No official cut exists (tools say 140–210 characters, some cut by lines); check the phone preview.
+7. Working rule: the promise is complete in about the first two lines. No official cut exists (tools say 140–210 characters, some cut by lines); check the phone preview. Rule of thumb from the creator "10-3-1" recipe (hook under 10 words), kept as a tiebreaker only: a shorter line 1 is fine, a concrete line 1 comes first. Its other two parts (three emotional words, a feel-good closer) are not adopted; they conflict with item 6 and `## Edit the opening and ending together`.
 
 - The repo's own inference, not a LinkedIn classifier list. Avoid: "Das ist nicht X. Das ist Y.", "weniger X, mehr Y" openers, staccato fragment chains ("Ein Brief. Handgeschrieben. Echt."), punchline closers, "Unpopuläre Meinung:", "Niemand redet darüber", "Stell dir vor", emoji chains, rhetorical questions the text never answers.
 
@@ -97,8 +97,17 @@ One pass, in this order; never shown to the founder as a score.
 - Edit in the founder's demonstrated channel and language. Preserve ordinary nouns, rhythm, humor, and uncertainty; never borrow a creator's profanity, vulnerability, revenue, or authority.
 - Use readable paragraphs and varied sentence length. Stop when the point is clear; no fixed ideal length or line-by-line suspense format.
 - Place links per `## Links`. Hashtags are optional topic labels, not a required growth tactic.
-- Add a real photo, screenshot, or diagram when it provides evidence or helps explain the point. Text-only is a valid choice. A before/after visual should make its comparison legible on a phone; avoid copying a dense desktop graphic into the feed.
+- Default to an image post (founder habit, 2026-11-15): propose one real photo, screenshot, or diagram from existing material that provides evidence or helps explain the point. Text-only stays valid when no real asset exists; never invent one. A before/after visual should make its comparison legible on a phone; avoid copying a dense desktop graphic into the feed.
 - Recommend a document carousel only when several pages improve understanding enough to justify the work. Do not generate fake product screenshots, user quotes, or images presented as evidence of a real event. Verify current upload requirements when producing an asset; format preferences are design choices, not performance guarantees.
+
+### Alt text
+
+Every image post gets one alt-text line next to the post (LinkedIn: "Add alt text" in the image editor; the field showed a 1,000-character cap on 2026-11-15, re-check when posting).
+
+- At most 150 characters. Describe what is visibly there and why it matters to the post. Do not start with "Bild von", "Foto von" or "Screenshot von"; do not repeat the post text.
+- Text inside the image (screenshot, graphic): carry its core statement into the alt text.
+- Founder's name and role belong in it only for photos of the founder, woven in plainly ("Thomas Lorenz, Gründer von Brief-nach-Berlin, hält einen handgeschriebenen Brief"). For screenshots and diagrams only describe; no name or keyword stuffing.
+- That a name in alt text is indexed and helps search is a practitioner claim (Teltz, LinkedIn post), not a LinkedIn statement; see `knowledge/evidence/claims-register.md`. The primary reason is accessibility.
 
 ## Links
 
@@ -143,6 +152,8 @@ Curious readers check the profile, not the website. The headline names the proje
 Use the optional public-post review in the existing `experiments.md`, not a second tracking system. Before publication, identify one desired outcome appropriate to the project: a useful reply, relevant visibility, resource use, introduction, or payment-related action. Do not force a sales goal onto a free or civic project.
 
 After the founder confirms publication, record the post reference, observation time, distribution context, intended audience, and actual goal-relevant result. Keep unknown values blank or `not recorded`. Available diagnostics may include reach, audience demographics, saves, sends, profile visits, and external-link visits. These are estimated platform measures; own activity can count, and audience data may be unavailable. Clicks do not establish use or payment.
+
+Fit rate, per post: the founder looks at who reacted or commented (post statistics, "Wer hat reagiert") and counts people who pass the persona's `**Fit-Haken:**` (`recipient-context.md`, `## Fit ticks before the first touch`), by hand, from public profiles, no scraping. Record `passende Leute pro 1.000 Impressions` next to impressions. Reason: a post with more views can attract fewer of the right people (practitioner example, Lakajev 2026-11: 4.3 vs 0.6 fitting people per 1,000 views; unaudited, see claims register). Fit rate is the secondary measure for reach posts; for action posts the goal-relevant result stays primary. Sample 20 or more engaged people before reading a trend; fewer is an anecdote.
 
 Compare posts at a similar elapsed time and record paid promotion or unusual external amplification. Change one deliberate variable in the next comparable post. A few posts produce a useful hypothesis, not a causal experiment or a performance guarantee. Actual replies belong in the normal interaction and learning flow.
 

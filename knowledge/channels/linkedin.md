@@ -29,6 +29,16 @@ The operating goal is zero blank-page work, not autonomous account activity. Sal
 
 A free account can message 1st-degree connections, and send message requests to members of a shared LinkedIn Group and current coworkers; InMail and Open Profile messages are Premium ([Help a554575](https://www.linkedin.com/help/linkedin/answer/a554575/send-messages-on-linkedin?lang=en), checked 2026-11-11). Do not treat a public comment as a DM route. Legal and platform limits: `knowledge/markets/germany-eu.md` (`## Rechtliche Kurzreferenz für Outreach`).
 
+## Existing network first
+
+Before adding new connections, segment the 1st-degree network the founder already has. LinkedIn's own export (Settings & Privacy → Data privacy → Get a copy of your data → Connections) returns a CSV with name, profile URL, company, position, connection date, and an email only where the contact allows it; 1st-degree only, desktop only ([Help a566336](https://www.linkedin.com/help/linkedin/answer/a566336/export-connections-from-linkedin), checked 2026-11-24). The founder requests and downloads it; Sales OS may filter the file he provides by persona (role and company keywords), then pick a small segment with one shared, relevant reason to write. Verify each person's current role on the profile before drafting; the export can be stale. The export is for segmenting, not a mailing list: an email from it is no consent for a cold email (legal route in `knowledge/markets/germany-eu.md`).
+
+New connections, when needed, should look like the best existing contact or client (same role, organisation type, region), not a broad list.
+
+## Inbox sweep
+
+Old threads are leads too. Periodically, the founder reads through DMs of the last months for unanswered questions, promised material, or a stated later date he never closed. Each finding goes through `knowledge/strategies/follow-up.md`: deliver what was promised, or open with a short apology for the late reply and the one thing they asked. A thread that simply went quiet is not a lead; it needs a new reason per the follow-up table.
+
 ## Native writing shape
 
 - Use the founder's true identity and relationship to the product; never simulate a team or borrowed authority.

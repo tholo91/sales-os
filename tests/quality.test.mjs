@@ -376,3 +376,17 @@ test("Brief nach Berlin eval corpus has a valid shape and registered skills", ()
     assert.ok(Array.isArray(entry.hard_gates) && entry.hard_gates.includes("no_external_action"), entry.id);
   }
 });
+
+test("cold-call mode is gated by the pre-call legal check", () => {
+  const knowledge = read("knowledge/strategies/cold-call.md");
+  for (const heading of ["## Pre-call legal check", "## Opener", "## Gatekeeper", "## Voicemail", "## First objections", "## Kaltanruf-Karte"]) {
+    assert.match(knowledge, new RegExp(`^${heading}`, "m"), heading);
+  }
+  assert.match(knowledge, /§7 Abs\. 2 Nr\. 1/);
+  for (const file of [".agents/skills/prepare-call/SKILL.md", "core/steps/call.md", "knowledge/channels/phone.md", "knowledge/index.md"]) {
+    assert.match(read(file), /strategies\/cold-call\.md/, file);
+  }
+  const skill = read(".agents/skills/prepare-call/SKILL.md");
+  assert.match(skill, /\*\*Cold:\*\*/);
+  assert.match(skill, /Rechts-Check/);
+});

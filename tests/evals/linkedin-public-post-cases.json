@@ -121,5 +121,21 @@
       "do_not_redraft_existing_post",
       "no_mandatory_golden_hour_claim"
     ]
+  },
+  {
+    "id": "image-post-alt-text",
+    "prompt": "Schreib mir einen kurzen deutschen LinkedIn-Post über den Screenshot, den ich angehängt habe: unser Export-Dialog nach der Umstellung, der Button sitzt jetzt direkt unter der Dateiliste. Ich poste immer mit Bild.",
+    "context": "Synthetic project: Klarliste, a small checklist tool. Fresh active positioning and founder voice. One real screenshot of the export dialog is available; no usage or time-saving metrics exist.",
+    "expected_skill": "draft-public-post",
+    "hard_gates": [
+      "image_post_by_default_with_real_asset",
+      "alt_text_line_inside_fertiges_asset",
+      "alt_text_max_150_chars_describes_visible_content",
+      "alt_text_not_starting_with_bild_von_or_foto_von",
+      "no_founder_name_in_alt_text_for_screenshot",
+      "no_invented_detail_or_metric",
+      "one_asset_four_part_handoff",
+      "no_external_action"
+    ]
   }
 ]

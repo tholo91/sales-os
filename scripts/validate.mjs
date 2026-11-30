@@ -187,6 +187,7 @@ for (const persona of ["media-podcasts", "creators-influencers", "ngos-civic-org
   read(`knowledge/personas/${persona}.md`);
 }
 read("knowledge/channels/instagram-reels.md");
+read("knowledge/strategies/cold-call.md");
 
 if (errors.length) {
   console.error(errors.map((error) => `- ${error}`).join("\n"));

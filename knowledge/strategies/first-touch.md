@@ -49,6 +49,8 @@ No ask only for pure thank-yous, public comments, and warming touches. **Referra
 
 **Give-first asset:** the persona's `## Give-first asset`; offer only what exists or mark `[PRÜFEN: Asset gebaut?]`. Nothing unsolicited for funders.
 
+**Invite instead of pitch:** a small, dated group format can be the give-first offer for a segment that shares one moment (an online round before a hearing, a short workshop for campaigners on one topic). The message invites to the format, names who it is for and the date, and asks one yes/no question (`Soll ich dir den Link schicken?`). Only formats that are really planned, with a date, or `[PRÜFEN: Termin steht?]`; never invent scarcity. It is not a 1:1 call ask, but the format must stay short and useful even for someone who never uses the product.
+
 **Length:**
 - LinkedIn/Instagram first DM: aim for 50–70 words; at most about 90 with a what-it-is half-clause.
 - Instagram message request to a non-follower: 80 words or fewer, text only.

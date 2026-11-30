@@ -1,4 +1,4 @@
 interface:
   display_name: "Prepare Call"
-  short_description: "Prepare or rehearse one multiplier or sales call"
-  default_prompt: "Use $prepare-call to prepare or rehearse this multiplier, validation, discovery, demo, pilot, or pricing call."
+  short_description: "Prepare or rehearse one multiplier, sales, or cold call"
+  default_prompt: "Use $prepare-call to prepare or rehearse this multiplier, validation, discovery, demo, pilot, pricing, or cold call."

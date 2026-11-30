@@ -18,7 +18,7 @@ Require a concrete problem hypothesis, target-person hypothesis, and learning go
 - `knowledge/personas/<persona>.md`, section `## Where to find them`
 - `knowledge/foundations/audience-language.md`
 - `knowledge/foundations/channel-choice.md`
-- `knowledge/strategies/recipient-context.md`
+- `knowledge/strategies/recipient-context.md` (include `## Fit ticks before the first touch`: check the persona's `**Fit-Haken:**` before a target enters the board)
 - The active project's validation, ICP, and evidence artifacts
 - Only the matching channel and Germany/EU, US, or cross-border market references
 

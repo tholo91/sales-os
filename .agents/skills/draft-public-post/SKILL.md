@@ -53,10 +53,12 @@ Return exactly these four sections in the founder's language:
 
 1. `Nächste Aktion:` the single publishing test being run.
 2. `Fertiges Asset:` one final post for the named supported platform.
-3. `Dein manueller Schritt:` `Vor dem Senden prüfen:` first (open markers, at most three items), then, once they are closed, manually publish on the named platform when you can stay about 60 minutes, and reply publicly to substantive comments first.
-4. `Sag mir danach:` publication confirmation plus the result relevant to the post's goal, such as substantive replies, intended audience reached, or link visits; use only available, dated evidence. Also ask for substantive commenters (name plus comment) for the DM bridge in `knowledge/strategies/linkedin-public-post.md`.
+3. `Dein manueller Schritt:` `Vor dem Senden prüfen:` first (open markers, at most three items; with an image, add "Alt-Text im Bild-Editor eingetragen" as a fixed check), then, once they are closed, manually publish on the named platform when you can stay about 60 minutes, and reply publicly to substantive comments first.
+4. `Sag mir danach:` publication confirmation plus the result relevant to the post's goal, such as substantive replies, intended audience reached, or link visits; use only available, dated evidence. Also ask for substantive commenters (name plus comment) for the DM bridge in `knowledge/strategies/linkedin-public-post.md`, and for the fit rate (people among those who reacted who pass the persona's fit ticks, per 1,000 impressions; same file, `## Learn from an actual post`).
 
 If source material is thin, still return one complete post from recorded facts; mark open facts inline, for example `[PRÜFEN: aktuelle Zahl und was sie zählt]`, and put the one question in `Dein manueller Schritt`. Markers fill details, never the core: a premise whose core material does not exist switches per `core/steps/publish.md` step 4. A post with open markers is not ready to publish; say so in plain words.
+
+For LinkedIn, `Fertiges Asset` defaults to an image post: after the post text one line `Bild:` naming one real asset from existing material (screenshot, photo, diagram; if none exists, `[PRÜFEN: welches echte Bild]` or an explicit text-only choice) and one line `Alt-Text:` per `knowledge/strategies/linkedin-public-post.md` (section Alt text). Never invent an image.
 
 `Fertiges Asset` may end with exactly one line `Alternativer Einstieg:` built from a different centre that has material, with the body unchanged.
 

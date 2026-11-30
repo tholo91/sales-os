@@ -25,6 +25,18 @@ Fill these from existing project and contact evidence. Keep it as a short intern
 
 If the fit or reason to contact cannot be stated honestly, research that one gap or choose another person. Do not pad drafts with generic praise. If capability is unclear but relevance is established, use a narrow question about responsibility rather than treating the person as a buyer or promoter.
 
+## Fit ticks before the first touch
+
+Before a target goes on the pipeline board, test it against 5–6 yes/no ticks per persona. This is the cheap gate before the five-field check: it decides who is worth a draft at all. Method adapted from a practitioner training (Matt Lakajev, "Ideal Prospect Check", 2026-11); the tool-based automation is not adopted, only the idea of fixing the ticks first.
+
+1. Derive the ticks from the founder's best real contacts or conversations, not from a wish list. Typical ticks: role or remit, the concrete issue or workflow, an active audience or community, recent public activity on the topic, region or language, a stated or visible trigger. Store them per persona in `workspace/projects/<slug>/personas.md` as `**Fit-Haken:**`.
+2. Check each tick by hand on the person's own public profile or page, with source and date. A tick that cannot be verified is open, not passed. No scraping, bulk enrichment, or automatic tagging.
+3. All ticks passed: eligible for a draft. One tick failed: public comment only, or choose another person. Two or more failed: drop the row.
+4. A person who only liked a post or viewed a profile still has to pass the ticks. A signal alone never replaces the check (`## Comment-to-DM bridge` in `linkedin-public-post.md` stays the rule).
+5. After 5–10 real conversations, review which ticks the people who replied had in common; change at most one tick at a time.
+
+Evidence status: working hypothesis from a vendor training with no measured uplift (`knowledge/evidence/claims-register.md`).
+
 ## Choose the purpose first
 
 | Purpose | What to make explicit | What counts as a suitable outcome |
